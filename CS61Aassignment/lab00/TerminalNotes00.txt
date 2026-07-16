@@ -15,3 +15,17 @@ enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment/lab00$ pytho
 enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment/lab00$ cd ..
 enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment$ ls
 lab00
+
+## On how to git commit:
+0. git status
+1. git add . ## git restore
+2. git commit -m "message"
+3. git push origin main
+
+## Network issue fix only for GFW:
+env | grep -i proxy
+unset HTTPS_PROXY
+export HTTPS_PROXY="http://127.0.0.1:7890"
+export HTTP_PROXY="http://127.0.0.1:7890"
+grep -n "PROXY\|proxy" ~/.bashrc ~/.profile /etc/environment 2>/dev/null
+git push origin main
