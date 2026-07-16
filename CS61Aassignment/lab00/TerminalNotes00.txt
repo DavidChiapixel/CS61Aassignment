@@ -1,0 +1,17 @@
+enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment$ cd CS61Aassignment/lab00
+enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment/lab00$ python3 -i lab00.py
+>>> help() ## press Enter to exit
+>>> help(twenty_twenty_six) ## press Q to get rid of the [END]
+>>> exit() ## or Ctrl+D
+
+enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment/lab00$ python3
+>>> import lab00
+>>> from lab00 import twenty_twenty_six
+>>> twenty_twenty_six()
+2026
+>>> twenty_twenty_six
+<function twenty_twenty_six at 0x7ed1bb185c60>
+
+enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment/lab00$ cd ..
+enovo@LAPTOP-VNU2SVAA:~/agent/CS61A/CS61Aassignment/CS61Aassignment$ ls
+lab00
